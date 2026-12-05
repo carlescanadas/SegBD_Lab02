@@ -1,0 +1,9 @@
+# Lista positiva: ningún secreto, log, dump o archivo del host entra en el contexto.
+**
+!app/
+!app/*.py
+!app/requirements.txt
+!app/Dockerfile
+!init_postgres.sql
+!init_postgres_vulnerable.sql
+!init_mysql.sql

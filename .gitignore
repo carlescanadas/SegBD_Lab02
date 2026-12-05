@@ -1,0 +1,17 @@
+# No versionar secretos, PKI privada, logs o backups locales
+.secrets/
+.runtime/
+certs/
+evidence/
+backups/
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+*.zip
+
+# Registros locales
+*.log

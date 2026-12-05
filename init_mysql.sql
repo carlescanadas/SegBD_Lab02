@@ -1,0 +1,3 @@
+-- Esquema MySQL utilizado en ambos escenarios. Los roles se crean por Python.
+CREATE TABLE IF NOT EXISTS usuarios (id BIGINT AUTO_INCREMENT PRIMARY KEY, nombre VARCHAR(80) UNIQUE NOT NULL, email VARCHAR(255) NOT NULL);
+CREATE TABLE IF NOT EXISTS notas (id BIGINT AUTO_INCREMENT PRIMARY KEY, mensaje TEXT NOT NULL, prioridad INTEGER NOT NULL);
